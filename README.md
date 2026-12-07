@@ -2,7 +2,7 @@
 
 [![conformance](https://github.com/Neeeophytee/mcp-stateless-conformance/actions/workflows/conformance.yml/badge.svg)](https://github.com/Neeeophytee/mcp-stateless-conformance/actions/workflows/conformance.yml)
 [![spec](https://img.shields.io/badge/MCP%20spec-2026--07--28-6E56CF)](https://modelcontextprotocol.io/specification/2026-07-28/changelog)
-[![conformant](https://img.shields.io/badge/conformant-424%20of%205942%20probed-2EA043)](#-fully-conformant-424)
+[![conformant](https://img.shields.io/badge/conformant-443%20of%205988%20probed-2EA043)](#-fully-conformant-443)
 [![corpus](https://img.shields.io/badge/corpus-9794%20servers-0969DA)](servers.json)
 [![PRs welcome](https://img.shields.io/badge/PRs-add%20your%20server-8250DF)](CONTRIBUTING.md)
 [![r/webafterai](https://img.shields.io/badge/reddit-r%2Fwebafterai-FF4500?logo=reddit&logoColor=white)](https://reddit.com/r/webafterai)
@@ -18,26 +18,26 @@ No self-reported badges, no vendor claims. Re-run it yourself:
 node conformance.mjs servers.json results.jsonl
 ```
 
-**Probed:** 2026-11-30T18:13:15.609Z · **Corpus:** 9794 remote servers from the official MCP registry
+**Probed:** 2026-12-07T18:15:06.636Z · **Corpus:** 9794 remote servers from the official MCP registry
 
 ## Scoreboard
 
 | Verdict | Count | Share |
 | --- | ---: | ---: |
-| ✅ Fully conformant | **424** | 4.3% |
-| 🟡 Implements `server/discover`, fails ≥1 MUST | 1426 | 14.6% |
-| 🟠 Answers cold requests, no 2026 surface | 1164 | 11.9% |
-| 🔴 Legacy stateful | 2928 | 29.9% |
-| 🔒 Auth-gated (not probeable) | 2474 | 25.3% |
+| ✅ Fully conformant | **443** | 4.5% |
+| 🟡 Implements `server/discover`, fails ≥1 MUST | 1427 | 14.6% |
+| 🟠 Answers cold requests, no 2026 surface | 1147 | 11.7% |
+| 🔴 Legacy stateful | 2971 | 30.3% |
+| 🔒 Auth-gated (not probeable) | 2437 | 24.9% |
 | 🔌 Deprecated HTTP+SSE transport (not probed) | 447 | 4.6% |
-| ⚫ Unreachable | 931 | 9.5% |
+| ⚫ Unreachable | 922 | 9.4% |
 
-Of **5942** servers that answered an unauthenticated request,
-**424** (7.1%) fully conform.
+Of **5988** servers that answered an unauthenticated request,
+**443** (7.4%) fully conform.
 
-> **Read the server count with care.** The 1850 servers with any
-> 2026 surface come from **415 operators**, and the
-> 424 conformant ones from **302 operators**. One vendor may deploy the
+> **Read the server count with care.** The 1870 servers with any
+> 2026 surface come from **425 operators**, and the
+> 443 conformant ones from **317 operators**. One vendor may deploy the
 > same codebase to many endpoints. Operator count is the honest adoption signal.
 
 ### By operator
@@ -47,6 +47,7 @@ Of **5942** servers that answered an unauthenticated request,
 | `io.github.cyanheads` | 71 | 71 |
 | `io.github.jdhart81` | 30 | 30 |
 | `com.roxyapi` | 13 | 13 |
+| `com.daedalmap` | 10 | 5 |
 | `io.github.nyuchi` | 3 | 3 |
 | `io.github.SidneyBissoli` | 3 | 3 |
 | `io.github.stillmarcus24` | 3 | 3 |
@@ -57,249 +58,257 @@ Of **5942** servers that answered an unauthenticated request,
 | `io.github.revolist` | 2 | 2 |
 | `io.github.beepboop2025` | 2 | 1 |
 | `io.github.vybenetwork` | 2 | 1 |
-| `ac.inference.sh` | 1 | 1 |
 | `ai.analyticslegends` | 1 | 1 |
-| `ai.cueframe` | 1 | 1 |
+| `ac.inference.sh` | 1 | 1 |
 | `ai.genomicintelligence` | 1 | 1 |
-| `ai.foura` | 1 | 1 |
-| `ai.dsght` | 1 | 1 |
+| `ai.keenable` | 1 | 1 |
 | `ai.justdomain` | 1 | 1 |
+| `ai.foura` | 1 | 1 |
 | `ai.modulos` | 1 | 1 |
 | `ai.nexez` | 1 | 1 |
+| `ai.cueframe` | 1 | 1 |
+| `ai.promptarch` | 1 | 1 |
+| `ai.robomart` | 1 | 1 |
+| `ai.popdot` | 1 | 1 |
 | `ai.offerhopper.mcp` | 1 | 1 |
+| `ai.pubfi` | 1 | 1 |
 | `ai.muffed` | 1 | 1 |
 | `ai.ohmyfin` | 1 | 1 |
-| `ai.robomart` | 1 | 1 |
-| `ai.promptarch` | 1 | 1 |
-| `ai.popdot` | 1 | 1 |
-| `ai.pubfi` | 1 | 1 |
 | `ai.revuo` | 1 | 1 |
 | `ai.tokenarcade` | 1 | 1 |
 | `ai.workingmemory` | 1 | 1 |
-| `app.evlek` | 1 | 1 |
 | `app.himalayas` | 1 | 1 |
 | `app.fluentive` | 1 | 1 |
 | `app.opendealer` | 1 | 1 |
+| `app.evlek` | 1 | 1 |
 | `app.racecalendar` | 1 | 1 |
+| `app.tradeit` | 1 | 1 |
 | `app.onehaus` | 1 | 1 |
 | `app.saber.mcp` | 1 | 1 |
-| `app.tradeit` | 1 | 1 |
-| `app.trustydata` | 1 | 1 |
-| `app.sallim` | 1 | 1 |
-| `at.memebo` | 1 | 1 |
-| `blog.tenjin` | 1 | 1 |
 | `au.com.rtopacks` | 1 | 1 |
-| `ar.energetica` | 1 | 1 |
+| `blog.tenjin` | 1 | 1 |
+| `app.sallim` | 1 | 1 |
+| `app.trustydata` | 1 | 1 |
+| `at.memebo` | 1 | 1 |
 | `au.com.cameronwilson.camfeed` | 1 | 1 |
+| `ar.energetica` | 1 | 1 |
 | `build.exascale` | 1 | 1 |
-| `by.authorized` | 1 | 1 |
-| `br.com.brasilnfe` | 1 | 1 |
-| `ca.veilpoint` | 1 | 1 |
-| `cat.2022` | 1 | 1 |
 | `au.com.totalparks` | 1 | 1 |
-| `ch.entscheidsuche` | 1 | 1 |
+| `by.authorized` | 1 | 1 |
 | `build.naru` | 1 | 1 |
-| `cloud.nttzen.secdb` | 1 | 1 |
+| `cat.2022` | 1 | 1 |
+| `ca.veilpoint` | 1 | 1 |
+| `br.com.brasilnfe` | 1 | 1 |
 | `co.ainumbers` | 1 | 1 |
+| `ch.entscheidsuche` | 1 | 1 |
+| `cloud.nttzen.secdb` | 1 | 1 |
+| `co.tempguru` | 1 | 1 |
 | `com.a2a2p` | 1 | 1 |
+| `coach.marian` | 1 | 1 |
+| `com.aidemos` | 1 | 1 |
 | `com.apple-rag` | 1 | 1 |
+| `com.babyblueviper` | 1 | 1 |
 | `com.besot` | 1 | 1 |
 | `com.appskyline` | 1 | 1 |
-| `com.babyblueviper` | 1 | 1 |
 | `com.avnester.mcp` | 1 | 1 |
-| `com.bluepillow` | 1 | 1 |
 | `com.brokerchooser` | 1 | 1 |
 | `com.chartercaptain` | 1 | 1 |
+| `com.bluepillow` | 1 | 1 |
 | `com.cloudflare.mcp` | 1 | 1 |
-| `com.coverage-rights` | 1 | 1 |
 | `com.crosbynews` | 1 | 1 |
+| `com.coverage-rights` | 1 | 1 |
 | `com.contrastcyber` | 1 | 1 |
-| `com.datahyena` | 1 | 1 |
-| `com.datanexusmcp` | 1 | 1 |
 | `com.devexpress` | 1 | 1 |
-| `com.entangleeq` | 1 | 1 |
+| `com.datahyena` | 1 | 1 |
 | `com.ediscoverydecoder` | 1 | 1 |
-| `com.epovest` | 1 | 1 |
+| `com.entangleeq` | 1 | 1 |
 | `com.feode` | 1 | 1 |
-| `com.feranor` | 1 | 1 |
+| `com.epovest` | 1 | 1 |
 | `com.examova` | 1 | 1 |
-| `com.followontours` | 1 | 1 |
-| `com.geezerkeeper` | 1 | 1 |
 | `com.gankdat` | 1 | 1 |
-| `com.freqblog` | 1 | 1 |
+| `com.feranor` | 1 | 1 |
+| `com.geezerkeeper` | 1 | 1 |
+| `com.followontours` | 1 | 1 |
 | `com.gleanmark` | 1 | 1 |
+| `com.freqblog` | 1 | 1 |
+| `com.gofrantic` | 1 | 1 |
 | `com.holdingsintel` | 1 | 1 |
-| `com.imperioutils` | 1 | 1 |
 | `com.ivisa.www` | 1 | 1 |
+| `com.imperioutils` | 1 | 1 |
 | `com.lawstronaut` | 1 | 1 |
-| `com.jobmojito` | 1 | 1 |
-| `com.kitsdeals` | 1 | 1 |
-| `com.kenwea.www` | 1 | 1 |
-| `com.legalfournier` | 1 | 1 |
 | `com.koalcheck` | 1 | 1 |
-| `com.lightbringer` | 1 | 1 |
 | `com.krosos` | 1 | 1 |
 | `com.luneresearch` | 1 | 1 |
+| `com.kenwea.www` | 1 | 1 |
+| `com.lightbringer` | 1 | 1 |
+| `com.jobmojito` | 1 | 1 |
+| `com.legalfournier` | 1 | 1 |
 | `com.mart402` | 1 | 1 |
 | `com.mandateshield` | 1 | 1 |
-| `com.mangoinventory` | 1 | 1 |
-| `com.meritvalue` | 1 | 1 |
 | `com.medusajs` | 1 | 1 |
+| `com.meritvalue` | 1 | 1 |
+| `com.mangoinventory` | 1 | 1 |
 | `com.mycardfolio` | 1 | 1 |
-| `com.multilocale` | 1 | 1 |
 | `com.myhairmailtools` | 1 | 1 |
 | `com.negativeev` | 1 | 1 |
+| `com.multilocale` | 1 | 1 |
 | `com.ntop` | 1 | 1 |
-| `com.newscatcherapi` | 1 | 1 |
-| `com.obriym-crm` | 1 | 1 |
-| `com.nobleblocks` | 1 | 1 |
 | `com.noteboxd` | 1 | 1 |
+| `com.newscatcherapi` | 1 | 1 |
+| `com.nobleblocks` | 1 | 1 |
 | `com.petabloom` | 1 | 1 |
+| `com.obriym-crm` | 1 | 1 |
+| `com.kitsdeals` | 1 | 1 |
 | `com.politicalcomms` | 1 | 1 |
-| `com.programacionsiemens` | 1 | 1 |
 | `com.predictionmarketspicks` | 1 | 1 |
 | `com.quantum-expectations` | 1 | 1 |
-| `com.rigorloop` | 1 | 1 |
+| `com.programacionsiemens` | 1 | 1 |
 | `com.qretro` | 1 | 1 |
+| `com.rigorloop` | 1 | 1 |
 | `com.senzing` | 1 | 1 |
-| `com.scanmalware.mcp` | 1 | 1 |
 | `com.seqbench` | 1 | 1 |
-| `com.songstoyoureyes` | 1 | 1 |
 | `com.smklog` | 1 | 1 |
+| `com.scanmalware.mcp` | 1 | 1 |
 | `com.skiplagged` | 1 | 1 |
 | `com.somosvelora` | 1 | 1 |
+| `com.songstoyoureyes` | 1 | 1 |
 | `com.sourcey` | 1 | 1 |
-| `com.spocont` | 1 | 1 |
 | `com.spacexploration` | 1 | 1 |
-| `com.storiesonboard` | 1 | 1 |
-| `com.squirrelscan` | 1 | 1 |
-| `com.sponsorable` | 1 | 1 |
 | `com.stayker` | 1 | 1 |
-| `com.supovia` | 1 | 1 |
+| `com.spocont` | 1 | 1 |
+| `com.sponsorable` | 1 | 1 |
+| `com.storiesonboard` | 1 | 1 |
 | `com.teppek` | 1 | 1 |
+| `com.squirrelscan` | 1 | 1 |
+| `com.supovia` | 1 | 1 |
 | `com.thequietprotocol.www` | 1 | 1 |
 | `com.tubechop` | 1 | 1 |
-| `com.tipranks` | 1 | 1 |
-| `com.usesideways` | 1 | 1 |
 | `com.tulimoa` | 1 | 1 |
 | `com.unlistedinc` | 1 | 1 |
-| `com.windowsforum` | 1 | 1 |
+| `com.usesideways` | 1 | 1 |
+| `com.tipranks` | 1 | 1 |
 | `com.wikitolica` | 1 | 1 |
-| `com.zyberno` | 1 | 1 |
+| `com.windowsforum` | 1 | 1 |
 | `com.xquik` | 1 | 1 |
-| `de.agentview` | 1 | 1 |
+| `com.zyberno` | 1 | 1 |
 | `de.dm.mcp` | 1 | 1 |
-| `dev.busymate` | 1 | 1 |
+| `de.agentview` | 1 | 1 |
 | `dev.e18e` | 1 | 1 |
+| `dev.busymate` | 1 | 1 |
 | `dev.dnsdoctor` | 1 | 1 |
-| `dev.marksiazon` | 1 | 1 |
 | `dev.promplate` | 1 | 1 |
-| `dev.stitchapi` | 1 | 1 |
-| `dev.svelte` | 1 | 1 |
-| `dev.plugrail` | 1 | 1 |
+| `dev.marksiazon` | 1 | 1 |
+| `dev.nexbid` | 1 | 1 |
 | `dev.turva` | 1 | 1 |
-| `dev.stocklake` | 1 | 1 |
-| `dev.zerm` | 1 | 1 |
+| `dev.plugrail` | 1 | 1 |
+| `dev.svelte` | 1 | 1 |
+| `dev.stitchapi` | 1 | 1 |
 | `directory.nohumans` | 1 | 1 |
+| `dev.zerm` | 1 | 1 |
+| `dk.afbudsrejser` | 1 | 1 |
+| `dev.stocklake` | 1 | 1 |
+| `fi.akkilahdot` | 1 | 1 |
 | `fund.zooid` | 1 | 1 |
-| `eu.iban-test.www` | 1 | 1 |
-| `finance.shibui` | 1 | 1 |
-| `gl.parse` | 1 | 1 |
-| `fr.synergieloc` | 1 | 1 |
+| `games.moddable.tools` | 1 | 1 |
 | `glass.cocktail` | 1 | 1 |
-| `how.padel` | 1 | 1 |
+| `gl.parse` | 1 | 1 |
+| `finance.shibui` | 1 | 1 |
+| `eu.iban-test.www` | 1 | 1 |
 | `io.911fund.skills` | 1 | 1 |
 | `io.agent4` | 1 | 1 |
-| `io.chainflip-broker` | 1 | 1 |
-| `io.blockchainanalysis` | 1 | 1 |
+| `fr.synergieloc` | 1 | 1 |
+| `io.gamefork` | 1 | 1 |
+| `io.agentage` | 1 | 1 |
 | `io.genesisre` | 1 | 1 |
 | `io.dropyour` | 1 | 1 |
-| `io.gamefork` | 1 | 1 |
+| `io.chainflip-broker` | 1 | 1 |
+| `io.blockchainanalysis` | 1 | 1 |
+| `how.padel` | 1 | 1 |
+| `fr.hypotheques-en-ligne` | 1 | 1 |
 | `io.github.addychang` | 1 | 1 |
-| `io.github.aitrailblazer` | 1 | 1 |
 | `io.github.AKzar1el` | 1 | 1 |
+| `io.github.aitrailblazer` | 1 | 1 |
 | `io.github.AnthonyPuggs` | 1 | 1 |
-| `io.github.africanmarketos591` | 1 | 1 |
 | `io.github.antoinedelorme` | 1 | 1 |
-| `io.github.amirdaraee` | 1 | 1 |
-| `io.github.arcadia-finance` | 1 | 1 |
 | `io.github.apollographql` | 1 | 1 |
 | `io.github.asokore` | 1 | 1 |
+| `io.github.arcadia-finance` | 1 | 1 |
 | `io.github.astafford8488` | 1 | 1 |
+| `io.github.amirdaraee` | 1 | 1 |
 | `io.github.barneywohl` | 1 | 1 |
+| `io.github.africanmarketos591` | 1 | 1 |
 | `io.github.bankstatemently` | 1 | 1 |
-| `io.github.Clipform` | 1 | 1 |
 | `io.github.clerk` | 1 | 1 |
-| `io.github.byimprint` | 1 | 1 |
 | `io.github.codex-curator` | 1 | 1 |
-| `io.github.clouatre-labs` | 1 | 1 |
+| `io.github.byimprint` | 1 | 1 |
+| `io.github.Clipform` | 1 | 1 |
 | `io.github.creator35lwb-web` | 1 | 1 |
 | `io.github.crossi-dev` | 1 | 1 |
-| `io.github.coret` | 1 | 1 |
+| `io.github.clouatre-labs` | 1 | 1 |
 | `io.github.Damien829` | 1 | 1 |
+| `io.github.coret` | 1 | 1 |
 | `io.github.Dahliyaal` | 1 | 1 |
-| `io.github.dhamma-seeker` | 1 | 1 |
 | `io.github.DrRataplan` | 1 | 1 |
-| `io.github.epistemedeus` | 1 | 1 |
-| `io.github.Embassy-of-the-Free-Mind` | 1 | 1 |
-| `io.github.farestrabs` | 1 | 1 |
 | `io.github.equilibrium-team` | 1 | 1 |
+| `io.github.dhamma-seeker` | 1 | 1 |
+| `io.github.farestrabs` | 1 | 1 |
+| `io.github.epistemedeus` | 1 | 1 |
 | `io.github.emercoin` | 1 | 1 |
+| `io.github.Embassy-of-the-Free-Mind` | 1 | 1 |
 | `io.github.fetter-io` | 1 | 1 |
-| `io.github.Fish-Tacos` | 1 | 1 |
-| `io.github.fmadore` | 1 | 1 |
-| `io.github.fxmacrodata` | 1 | 1 |
-| `io.github.France-Care` | 1 | 1 |
 | `io.github.gautamgb` | 1 | 1 |
+| `io.github.fxmacrodata` | 1 | 1 |
+| `io.github.fmadore` | 1 | 1 |
+| `io.github.France-Care` | 1 | 1 |
+| `io.github.greencore-solutions` | 1 | 1 |
 | `io.github.grzesir` | 1 | 1 |
 | `io.github.getDynamoi` | 1 | 1 |
-| `io.github.hail-hq` | 1 | 1 |
-| `io.github.HarleyCoops` | 1 | 1 |
-| `io.github.HEUSAI` | 1 | 1 |
 | `io.github.hcompai` | 1 | 1 |
-| `io.github.globalsearchdata` | 1 | 1 |
-| `io.github.hurcanNansen` | 1 | 1 |
-| `io.github.greencore-solutions` | 1 | 1 |
+| `io.github.HarleyCoops` | 1 | 1 |
 | `io.github.iFan6oy` | 1 | 1 |
+| `io.github.Fish-Tacos` | 1 | 1 |
+| `io.github.globalsearchdata` | 1 | 1 |
+| `io.github.hail-hq` | 1 | 1 |
 | `io.github.irmasemma` | 1 | 1 |
+| `io.github.hurcanNansen` | 1 | 1 |
+| `io.github.Iron-Mark` | 1 | 1 |
 | `io.github.JaviMaligno` | 1 | 1 |
-| `io.github.imprezahost` | 1 | 1 |
 | `io.github.JcJamet` | 1 | 1 |
+| `io.github.joshrotenberg` | 1 | 1 |
 | `io.github.jordantete` | 1 | 1 |
 | `io.github.joelbarmettlerUZH` | 1 | 1 |
-| `io.github.joshrotenberg` | 1 | 1 |
 | `io.github.kansei-link` | 1 | 1 |
-| `io.github.keysersoft` | 1 | 1 |
 | `io.github.killbridge` | 1 | 1 |
 | `io.github.justjlee` | 1 | 1 |
+| `io.github.imprezahost` | 1 | 1 |
+| `io.github.keysersoft` | 1 | 1 |
 | `io.github.Kopaev` | 1 | 1 |
 | `io.github.LE-VAI` | 1 | 1 |
-| `io.github.liamohtee` | 1 | 1 |
 | `io.github.LumiRx` | 1 | 1 |
-| `io.github.Lulu-The-Narwhal` | 1 | 1 |
 | `io.github.MarshallBear1` | 1 | 1 |
+| `io.github.liamohtee` | 1 | 1 |
 | `io.github.mcpcentral-io` | 1 | 1 |
 | `io.github.medprice-ai` | 1 | 1 |
 | `io.github.meetclawdius` | 1 | 1 |
 | `io.github.MikeyPetrillo` | 1 | 1 |
 | `io.github.MLTCorp` | 1 | 1 |
-| `io.github.nansen-ai` | 1 | 1 |
 | `io.github.NellInc` | 1 | 1 |
 | `io.github.nalegaluorg` | 1 | 1 |
-| `io.github.nu-people` | 1 | 1 |
+| `io.github.nansen-ai` | 1 | 1 |
 | `io.github.nulib` | 1 | 1 |
+| `io.github.nu-people` | 1 | 1 |
 | `io.github.PayRam` | 1 | 1 |
-| `io.github.Philongevity` | 1 | 1 |
 | `io.github.PatrickPi1312` | 1 | 1 |
+| `io.github.Philongevity` | 1 | 1 |
 | `io.github.pixelvault-dev` | 1 | 1 |
-| `io.github.privatelawattorneys` | 1 | 1 |
 | `io.github.quotewise` | 1 | 1 |
-| `io.github.rhein1` | 1 | 1 |
-| `io.github.rationalbloks` | 1 | 1 |
-| `io.github.re-port-flow` | 1 | 1 |
+| `io.github.privatelawattorneys` | 1 | 1 |
 | `io.github.rezearcher` | 1 | 1 |
+| `io.github.rhein1` | 1 | 1 |
 | `io.github.RightOnPar-LLC` | 1 | 1 |
+| `io.github.re-port-flow` | 1 | 1 |
 | `io.github.rozetyp` | 1 | 1 |
+| `io.github.rationalbloks` | 1 | 1 |
 | `io.github.satohubai` | 1 | 1 |
 | `io.github.seunghan91` | 1 | 1 |
 | `io.github.subsquid-labs` | 1 | 1 |
@@ -307,52 +316,57 @@ Of **5942** servers that answered an unauthenticated request,
 | `io.github.TeamDev-IP` | 1 | 1 |
 | `io.github.thyn-ai` | 1 | 1 |
 | `io.github.timescale` | 1 | 1 |
-| `io.github.tickadoo` | 1 | 1 |
 | `io.github.troyhunt` | 1 | 1 |
+| `io.github.tickadoo` | 1 | 1 |
 | `io.github.ValmoDev` | 1 | 1 |
 | `io.github.UnityNodes` | 1 | 1 |
 | `io.github.Vaquill-AI` | 1 | 1 |
-| `io.github.vbhjckfd` | 1 | 1 |
-| `io.github.valuein` | 1 | 1 |
-| `io.github.webweaver-nexus` | 1 | 1 |
 | `io.github.WattCoin-Org` | 1 | 1 |
-| `io.github.wellknownmcp` | 1 | 1 |
+| `io.github.vhspace` | 1 | 1 |
+| `io.github.vbhjckfd` | 1 | 1 |
+| `io.github.webweaver-nexus` | 1 | 1 |
+| `io.github.valuein` | 1 | 1 |
 | `io.github.wnsod` | 1 | 1 |
+| `io.github.wellknownmcp` | 1 | 1 |
 | `io.github.YugantM` | 1 | 1 |
 | `io.github.zemloai-ctrl` | 1 | 1 |
 | `io.github.zation` | 1 | 1 |
-| `io.mediawork` | 1 | 1 |
 | `io.onchainagentintel` | 1 | 1 |
-| `io.laraplugins` | 1 | 1 |
-| `io.seaworthy` | 1 | 1 |
+| `io.mediawork` | 1 | 1 |
 | `io.simplyscan` | 1 | 1 |
+| `io.seaworthy` | 1 | 1 |
 | `io.tweekit` | 1 | 1 |
+| `it.taxcompass` | 1 | 1 |
+| `link.cyberelf.whetstone` | 1 | 1 |
 | `lu.chathome` | 1 | 1 |
 | `net.andrii` | 1 | 1 |
 | `net.programmes` | 1 | 1 |
+| `me.remem` | 1 | 1 |
+| `no.restplass` | 1 | 1 |
+| `no.apier` | 1 | 1 |
 | `org.americandefault` | 1 | 1 |
 | `online.sasame` | 1 | 1 |
 | `org.bull-run` | 1 | 1 |
 | `org.gdacs` | 1 | 1 |
 | `org.wegtultrarich` | 1 | 1 |
-| `pl.idfmetale` | 1 | 1 |
 | `org.sovgrid` | 1 | 1 |
+| `pl.idfmetale` | 1 | 1 |
 | `ru.activatedai` | 1 | 1 |
+| `se.sistaminuten` | 1 | 1 |
 | `ru.srezai` | 1 | 1 |
-| `sh.releases` | 1 | 1 |
 | `site.chatgpt.jessesay.leadproof` | 1 | 1 |
-| `site.chatgpt.larklaon.one-bad-idea` | 1 | 1 |
+| `sh.releases` | 1 | 1 |
 | `store.scvd` | 1 | 1 |
 | `tech.tessa` | 1 | 1 |
+| `site.chatgpt.larklaon.one-bad-idea` | 1 | 1 |
 | `tech.ensotrade` | 1 | 1 |
 | `xyz.urbanplayground` | 1 | 1 |
 | `io.github.pipeworx-io` | 1238 | 0 |
 | `ai.trendsmcp` | 20 | 0 |
 | `io.github.johnisanerd` | 18 | 0 |
-| `io.usefulapi` | 10 | 0 |
+| `io.usefulapi` | 14 | 0 |
 | `io.github.mikerawsonnz` | 9 | 0 |
 | `io.github.PrometheusAgency` | 8 | 0 |
-| `com.daedalmap` | 4 | 0 |
 | `dev.hatchloop` | 3 | 0 |
 | `io.github.apifymcpfactory-droid` | 3 | 0 |
 | `io.github.Cookient16` | 3 | 0 |
@@ -363,24 +377,23 @@ Of **5942** servers that answered an unauthenticated request,
 | `ai.gondola` | 1 | 0 |
 | `ai.primateintelligence` | 1 | 0 |
 | `ai.satoshidata` | 1 | 0 |
+| `ai.thinkpattern` | 1 | 0 |
 | `ai.villiers` | 1 | 0 |
-| `app.2ools` | 1 | 0 |
-| `ai.wubble` | 1 | 0 |
 | `app.savedthat` | 1 | 0 |
+| `ai.wubble` | 1 | 0 |
 | `at.designare` | 1 | 0 |
-| `co.tempguru` | 1 | 0 |
 | `cloud.atatravel` | 1 | 0 |
 | `com.apify` | 1 | 0 |
 | `com.am-lich` | 1 | 0 |
-| `com.ainetcafe` | 1 | 0 |
+| `com.bmcxiv` | 1 | 0 |
 | `com.borisinc` | 1 | 0 |
 | `com.changethisfile` | 1 | 0 |
 | `com.datasignalslab` | 1 | 0 |
 | `com.doseedo` | 1 | 0 |
 | `com.globalsourcepartners` | 1 | 0 |
 | `com.gribstream` | 1 | 0 |
-| `com.hergertsynthora` | 1 | 0 |
 | `com.leewaystudio` | 1 | 0 |
+| `com.hergertsynthora` | 1 | 0 |
 | `com.johnsessentials` | 1 | 0 |
 | `com.lowvyn` | 1 | 0 |
 | `com.metricduck` | 1 | 0 |
@@ -394,43 +407,43 @@ Of **5942** servers that answered an unauthenticated request,
 | `com.trip1` | 1 | 0 |
 | `dev.desvela` | 1 | 0 |
 | `dev.gemot` | 1 | 0 |
-| `events.belong` | 1 | 0 |
 | `es.boletinclaro` | 1 | 0 |
+| `events.belong` | 1 | 0 |
 | `info.blocksize.mcp` | 1 | 0 |
 | `io.apis` | 1 | 0 |
 | `io.emc2ai` | 1 | 0 |
 | `io.github.agenticempire` | 1 | 0 |
 | `io.github.abenassi` | 1 | 0 |
 | `io.github.avabuildsdata` | 1 | 0 |
-| `io.github.artvepa80` | 1 | 0 |
 | `io.github.AshutoshRaj97` | 1 | 0 |
+| `io.github.artvepa80` | 1 | 0 |
 | `io.github.benmilne-com` | 1 | 0 |
 | `io.github.basilalshukaili` | 1 | 0 |
 | `io.github.ContentWriterco` | 1 | 0 |
 | `io.github.cnghockey` | 1 | 0 |
-| `io.github.easywebshop` | 1 | 0 |
 | `io.github.fashionmascherine-svg` | 1 | 0 |
+| `io.github.easywebshop` | 1 | 0 |
 | `io.github.getambr` | 1 | 0 |
 | `io.github.hassanahashish-design` | 1 | 0 |
 | `io.github.hebcal` | 1 | 0 |
-| `io.github.incwo` | 1 | 0 |
-| `io.github.iQuesta` | 1 | 0 |
-| `io.github.james-robson` | 1 | 0 |
 | `io.github.influqa` | 1 | 0 |
-| `io.github.JdPG23` | 1 | 0 |
+| `io.github.incwo` | 1 | 0 |
 | `io.github.isaacaskew` | 1 | 0 |
+| `io.github.james-robson` | 1 | 0 |
+| `io.github.iQuesta` | 1 | 0 |
+| `io.github.JdPG23` | 1 | 0 |
 | `io.github.kapoost` | 1 | 0 |
 | `io.github.krasnoperov` | 1 | 0 |
 | `io.github.KincaidYang` | 1 | 0 |
 | `io.github.megabrainee` | 1 | 0 |
-| `io.github.Nikolife2016` | 1 | 0 |
 | `io.github.oasdiff` | 1 | 0 |
+| `io.github.Nikolife2016` | 1 | 0 |
 | `io.github.peterod99` | 1 | 0 |
 | `io.github.parkragsterman` | 1 | 0 |
 | `io.github.projecttron` | 1 | 0 |
-| `io.github.rccola990-cloud` | 1 | 0 |
 | `io.github.rnwy` | 1 | 0 |
 | `io.github.saezbaldo` | 1 | 0 |
+| `io.github.rccola990-cloud` | 1 | 0 |
 | `io.github.shawndei` | 1 | 0 |
 | `io.github.sellrock-de` | 1 | 0 |
 | `io.github.snehdhruv` | 1 | 0 |
@@ -439,26 +452,23 @@ Of **5942** servers that answered an unauthenticated request,
 | `io.github.Steven3265` | 1 | 0 |
 | `io.github.sunholo-data` | 1 | 0 |
 | `io.github.Timwal78` | 1 | 0 |
-| `io.github.trip2g` | 1 | 0 |
 | `io.github.veyvey45-eng` | 1 | 0 |
 | `io.github.wrbtc` | 1 | 0 |
 | `io.github.workopia` | 1 | 0 |
 | `io.github.yaotsakpo` | 1 | 0 |
 | `io.github.Whitemarmot` | 1 | 0 |
 | `io.systemprompt` | 1 | 0 |
-| `it.taxcompass` | 1 | 0 |
 | `llc.facet` | 1 | 0 |
 | `me.untype` | 1 | 0 |
 | `net.crawlora` | 1 | 0 |
+| `net.honeylabs` | 1 | 0 |
 | `news.geotone` | 1 | 0 |
-| `live.max4` | 1 | 0 |
-| `org.machupicchu` | 1 | 0 |
 | `org.448c` | 1 | 0 |
+| `live.max4` | 1 | 0 |
 | `rs.ferritin` | 1 | 0 |
-| `ru.zavod-stanki` | 1 | 0 |
 | `sh.twitr` | 1 | 0 |
+| `ru.zavod-stanki` | 1 | 0 |
 | `xyz.twzrd.intel` | 1 | 0 |
-| `za.co.simcloud` | 1 | 0 |
 
 ## What each check means
 
@@ -472,17 +482,17 @@ Of **5942** servers that answered an unauthenticated request,
 | `-32022` | minor-12 | Version mismatch **MUST** use `UnsupportedProtocolVersion`. |
 | `-32020` | minor-4/12 | `Mcp-Method` header/body mismatch **MUST** be rejected. |
 
-## ✅ Fully conformant (424)
+## ✅ Fully conformant (443)
 
 | Server | `server/discover` | Cold `tools/list` | No session id | `resultType` | `ttlMs`+`cacheScope` | `-32022` | `-32020` |
 | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | `ac.inference.sh/mcp` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `ai.analyticslegends/sap-analytics` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `ai.cueframe/cueframe` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `ai.dsght/public` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `ai.foura/mcp` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `ai.genomicintelligence/genomic-intelligence` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `ai.justdomain/just-domain` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `ai.keenable/web-search` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `ai.modulos/demo-booking` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `ai.muffed/muffed` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `ai.nexez/commerce` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -520,7 +530,10 @@ Of **5942** servers that answered an unauthenticated request,
 | `ch.entscheidsuche/mcp` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `cloud.nttzen.secdb/zen-secdb` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `co.ainumbers/tools` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `co.tempguru/event-staffing` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `coach.marian/eng-leadership-toolkit` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `com.a2a2p/a2a2p` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `com.aidemos/catalogue` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `com.apple-rag/mcp-server` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `com.appskyline/appskyline` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `com.avnester.mcp/property-intelligence` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -533,8 +546,12 @@ Of **5942** servers that answered an unauthenticated request,
 | `com.contrastcyber/api` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `com.coverage-rights/coverage-rights` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `com.crosbynews/weather` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `com.daedalmap/boundaries` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `com.daedalmap/county-map` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `com.daedalmap/hurricanes` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `com.daedalmap/reverse-geocoding` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `com.daedalmap/tornadoes` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `com.datahyena/signals` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `com.datanexusmcp/mcp-server` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `com.devexpress/docs` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `com.ediscoverydecoder/mcp` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `com.entangleeq/pay-transparency` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -547,6 +564,7 @@ Of **5942** servers that answered an unauthenticated request,
 | `com.gankdat/gankdat` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `com.geezerkeeper/referral-exit-routes` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `com.gleanmark/trademark-search` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `com.gofrantic/frantic` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `com.holdingsintel/mcp` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `com.imperioutils/fisco-it` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `com.ivisa.www/mcp` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -625,6 +643,7 @@ Of **5942** servers that answered an unauthenticated request,
 | `dev.dnsdoctor/dns-doctor` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `dev.e18e/e18e` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `dev.marksiazon/profile` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `dev.nexbid/discovery` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `dev.plugrail/jp-calendar` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `dev.promplate/hmr` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `dev.stitchapi/docs` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -633,15 +652,20 @@ Of **5942** servers that answered an unauthenticated request,
 | `dev.turva/turva-mcp` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `dev.zerm/zerm` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `directory.nohumans/registry` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `dk.afbudsrejser/travel-search` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `eu.iban-test.www/iban-validation` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `fi.akkilahdot/travel-search` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `finance.shibui/data` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `fr.hypotheques-en-ligne/hel` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `fr.synergieloc/immobilier` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `fund.zooid/zooidfund` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `games.moddable.tools/moddable-games-tools` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `gl.parse/mcp` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `glass.cocktail/cocktail-glass` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `how.padel/racket-reviews` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `io.911fund.skills/directory` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `io.agent4/agent4-tenant` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `io.agentage/memory` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `io.blockchainanalysis/mcp` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `io.chainflip-broker/crypto-swap` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `io.dropyour/dropyour` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -768,11 +792,11 @@ Of **5942** servers that answered an unauthenticated request,
 | `io.github.hail-hq/hail-mcp` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `io.github.HarleyCoops/workspace-alberta` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `io.github.hcompai/hai-agents` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `io.github.HEUSAI/notsy-facturacion` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `io.github.hurcanNansen/nansen-mcp` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `io.github.iFan6oy/flash-props-api` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `io.github.imprezahost/impreza-mcp` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `io.github.irmasemma/postcopilot-mcp` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `io.github.Iron-Mark/stellaroid-earn` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `io.github.JaviMaligno/vitamind` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `io.github.JcJamet/ia-qa-toolbox` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `io.github.jdhart81/agent-arbitration` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -815,7 +839,6 @@ Of **5942** servers that answered an unauthenticated request,
 | `io.github.Kopaev/openvan-travel` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `io.github.LE-VAI/designesy-org` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `io.github.liamohtee/agentcn` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `io.github.Lulu-The-Narwhal/lulu-ads` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `io.github.LumiRx/5arz-proof-of-human` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `io.github.MarshallBear1/juno-open-health-tools` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `io.github.mcpcentral-io/mcp-time` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -867,6 +890,7 @@ Of **5942** servers that answered an unauthenticated request,
 | `io.github.valuein/mcp-sec-edgar` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `io.github.Vaquill-AI/vaquill-mcp` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `io.github.vbhjckfd/timetable-api-node` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `io.github.vhspace/agentbase` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `io.github.vybenetwork/vybe-solana-api` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `io.github.WattCoin-Org/wattcoin-mcp-server` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `io.github.webweaver-nexus/webweaver-mcp-server` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -875,15 +899,19 @@ Of **5942** servers that answered an unauthenticated request,
 | `io.github.YugantM/hvtracker-mcp` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `io.github.zation/agent-radar` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `io.github.zemloai-ctrl/elecz` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `io.laraplugins/mcp` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `io.mediawork/mediawork` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `io.onchainagentintel/agent-zero-intel` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `io.seaworthy/mcp` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `io.simplyscan/simplyscan` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `io.tweekit/mcp` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `it.taxcompass/taxcompass` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `link.cyberelf.whetstone/tools` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `lu.chathome/chathome` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `me.remem/collections` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `net.andrii/booking` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `net.programmes/developer-tools` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `no.apier/mcp` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `no.restplass/travel-search` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `online.sasame/research` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `org.americandefault/research` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `org.bull-run/bullrun` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -893,6 +921,7 @@ Of **5942** servers that answered an unauthenticated request,
 | `pl.idfmetale/catalog-feed` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `ru.activatedai/activated-ai` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `ru.srezai/search` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `se.sistaminuten/travel-search` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `sh.releases/mcp` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `site.chatgpt.jessesay.leadproof/sales-agent` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `site.chatgpt.larklaon.one-bad-idea/not-work` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -901,13 +930,14 @@ Of **5942** servers that answered an unauthenticated request,
 | `tech.tessa/tessa-mcp-server` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `xyz.urbanplayground/events` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 
-## 🟡 Partial: implements `server/discover` but fails a MUST (1426)
+## 🟡 Partial: implements `server/discover` but fails a MUST (1427)
 
 | Server | `server/discover` | Cold `tools/list` | No session id | `resultType` | `ttlMs`+`cacheScope` | `-32022` | `-32020` |
 | --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | `ai.gondola/gondola` | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
 | `ai.primateintelligence/mcp` | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ |
 | `ai.satoshidata/wallet-intelligence` | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ |
+| `ai.thinkpattern/news` | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
 | `ai.trendsmcp/amazon` | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ |
 | `ai.trendsmcp/app-store` | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ |
 | `ai.trendsmcp/competitor-tracking` | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ |
@@ -930,20 +960,19 @@ Of **5942** servers that answered an unauthenticated request,
 | `ai.trendsmcp/youtube` | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ |
 | `ai.villiers/charter` | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
 | `ai.wubble/audio` | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
-| `app.2ools/mcp` | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
 | `app.savedthat/savedthat` | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
 | `at.designare/knowledge` | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
 | `cloud.atatravel/travel-agency` | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
-| `co.tempguru/event-staffing` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| `com.ainetcafe/ai-netcafe` | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ |
 | `com.am-lich/vietnamese-calendar` | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ |
 | `com.apify/apify-mcp-server` | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ |
+| `com.bmcxiv/breach402-owner-protection` | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
 | `com.borisinc/memory` | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ |
 | `com.changethisfile/mcp` | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ |
-| `com.daedalmap/boundaries` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| `com.daedalmap/county-map` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `com.daedalmap/tornadoes` | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
-| `com.daedalmap/volcanoes` | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ |
+| `com.daedalmap/earthquakes` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `com.daedalmap/geocoding` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `com.daedalmap/tsunamis` | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ |
+| `com.daedalmap/volcanoes` | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ |
+| `com.daedalmap/world_factbook` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `com.datasignalslab/datasignals-lab-mcp` | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ |
 | `com.doseedo/doseedo` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
 | `com.globalsourcepartners/emerging-markets-research` | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
@@ -2297,7 +2326,6 @@ Of **5942** servers that answered an unauthenticated request,
 | `io.github.Steven3265/homechecker-guides` | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
 | `io.github.sunholo-data/parse` | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
 | `io.github.Timwal78/squeezeos` | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
-| `io.github.trip2g/trip2g` | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
 | `io.github.veyvey45-eng/travel-monitor-launch` | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ |
 | `io.github.vybenetwork/solana-mcp-vybe` | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
 | `io.github.Whitemarmot/copyright01` | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
@@ -2308,47 +2336,49 @@ Of **5942** servers that answered an unauthenticated request,
 | `io.github.wrbtc/wallet-intelligence` | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ |
 | `io.github.yaotsakpo/inbin` | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
 | `io.systemprompt/reports` | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| `io.usefulapi/ably` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| `io.usefulapi/acuity-scheduling` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `io.usefulapi/all-quiet` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `io.usefulapi/amberflo` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `io.usefulapi/anvil` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `io.usefulapi/api2pdf` | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
-| `io.usefulapi/apivideo` | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
-| `io.usefulapi/autumn` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| `io.usefulapi/ably` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `io.usefulapi/acuity-scheduling` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| `io.usefulapi/all-quiet` | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ |
+| `io.usefulapi/amberflo` | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ |
+| `io.usefulapi/anvil` | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ |
+| `io.usefulapi/api2pdf` | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ |
+| `io.usefulapi/apivideo` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `io.usefulapi/autumn` | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ |
 | `io.usefulapi/bannerbear` | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
-| `io.usefulapi/bettermode` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| `it.taxcompass/taxcompass` | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ |
+| `io.usefulapi/bettermode` | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ |
+| `io.usefulapi/betterstack` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| `io.usefulapi/bird` | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ |
+| `io.usefulapi/braintree` | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ |
+| `io.usefulapi/census` | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ |
 | `live.max4/max4live` | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ |
 | `llc.facet/ucp-shopping` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
 | `me.untype/aboard` | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
 | `net.crawlora/crawlora-mcp` | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ |
+| `net.honeylabs/mcp` | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ |
 | `news.geotone/geotone` | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
 | `org.448c/sentinel` | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
-| `org.machupicchu/wonders-mcp` | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
 | `rs.ferritin/rustdoc` | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
 | `ru.zavod-stanki/cnc-catalog` | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
 | `sh.twitr/twitr` | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
 | `xyz.twzrd.intel/twzrd-agent-intel` | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ |
-| `za.co.simcloud/simcloud` | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ |
 
 ## Most-failed rules, among servers that claim 2026
 
-Ranked over the **1850** servers that implement `server/discover`, i.e. that
+Ranked over the **1870** servers that implement `server/discover`, i.e. that
 claim the new spec. Servers still on 2025 are counted as non-adopters, not as failures:
 a 2025-era server cannot "fail to return `-32022`" when it never defined that code, and
 mixing the two populations would turn non-adoption into a fake quality finding.
 
-| Rule | Adopters failing | of 1850 |
+| Rule | Adopters failing | of 1870 |
 | --- | ---: | ---: |
-| MUST return -32022 UnsupportedProtocolVersion (minor-12) | 1390 | 75% |
-| MUST return -32020 HeaderMismatch (minor-4/12) | 1385 | 75% |
-| SHOULD echo serverInfo in result _meta (major-2) | 1305 | 71% |
-| MUST answer cold tools/list without handshake (major-2) | 78 | 4% |
-| MUST set resultType (major-8) | 37 | 2% |
-| MUST return ttlMs + cacheScope on tools/list (minor-5) | 34 | 2% |
-| MUST serve independent requests (major-1) | 15 | 1% |
-| MUST NOT issue Mcp-Session-Id (major-1) | 2 | 0% |
+| MUST return -32022 UnsupportedProtocolVersion (minor-12) | 1394 | 75% |
+| MUST return -32020 HeaderMismatch (minor-4/12) | 1388 | 74% |
+| SHOULD echo serverInfo in result _meta (major-2) | 1308 | 70% |
+| MUST answer cold tools/list without handshake (major-2) | 86 | 5% |
+| MUST set resultType (major-8) | 38 | 2% |
+| MUST return ttlMs + cacheScope on tools/list (minor-5) | 35 | 2% |
+| MUST serve independent requests (major-1) | 8 | 0% |
+| MUST NOT issue Mcp-Session-Id (major-1) | 1 | 0% |
 
 ## Add your server
 
@@ -2364,7 +2394,7 @@ Shipped 2026-07-28 support? Get it on the board. It takes one line.
 **No gatekeeping and no vibes.** The probe decides, and it runs the same nine checks on
 your server as on everyone else's. If it fails, the PR tells you exactly which rule and where
 in the spec it lives, so you can fix it and push again. Failing the first time is normal;
-1390 servers currently miss "return -32022 UnsupportedProtocolVersion (minor-12)".
+1394 servers currently miss "return -32022 UnsupportedProtocolVersion (minor-12)".
 
 Auth-gated servers are welcome too. They're recorded as **unverified**, never as passing.
 if you want a green row, expose an unauthenticated `server/discover`, which the spec
